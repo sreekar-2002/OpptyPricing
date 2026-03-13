@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f3f3f3;
+            color: #333;
+        }
+
+        /* HEADER BANNER */
+
+        .banner {
+            height: 120px;
+            background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)),
+                url("https://images.unsplash.com/photo-1557804506-669a67965ba0");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding-left: 200px;
+        }
+
+        .banner h1 {
+            color: white;
+            font-size: 38px;
+            font-weight: 500;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 40px;
+        }
+
+        /* PRICE SECTION */
+
+        .price-title {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .price-title span {
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        .price-desc {
+            max-width: 850px;
+            line-height: 1.7;
+            color: #666;
+            margin-bottom: 90px;
+        }
+
+        /* EXPERIENCE SECTION */
+
+        .experience {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+        }
+
+        /* LEFT CONTENT */
+
+        .left {
+            flex: 1;
+        }
+
+        .left h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .left h2 span {
+            font-weight: 600;
+        }
+
+        /* dotted line */
+
+        .dots {
+            width: 190px;
+            height: 3px;
+            background: repeating-linear-gradient(to right,
+                    #e6a26b,
+                    #e6a26b 5px,
+                    transparent 5px,
+                    transparent 10px);
+            margin-bottom: 25px;
+        }
+
+        .left p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .left ol {
+            padding-left: 20px;
+            color: #444;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .left button {
+            background: #ddd;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        /* RIGHT IMAGE */
+
+        .right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .right img {
+            width: 420px;
+            height: auto;
+            object-fit: cover;
+
+            /* Custom organic shape */
+            border-radius: 40% 60% 60% 40% / 55% 40% 60% 45%;
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BANNER -->
+
+    <section class="banner">
+        <h1>Pricing</h1>
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <div class="container">
+
+        <h2 class="price-title">
+            Comprehensive Workshop for Just <span>₹2999!</span>
+        </h2>
+
+        <p class="price-desc">
+            At ProCareer, we are excited to offer our comprehensive 21Hrs workshop designed to equip you with essential
+            job-seeking skills, all for an incredible price of just ₹2999! Over these Twenty One engaging Hours, you
+            will master interview techniques, enhance your communication and body language skills, optimize your
+            LinkedIn profile, and build your personal brand. Don't miss this opportunity to invest in your future and
+            gain competitive edge needed to succeed in the job market!
+        </p>
+
+
+        <div class="experience">
+
+            <div class="left">
+
+                <h2>Enhance Your <span>Experience</span></h2>
+
+                <div class="dots"></div>
+
+                <p>
+                    At ProCareer, we offer a comprehensive 21 Hrs workshop that covers:
+                </p>
+
+                <ol>
+                    <li>Interview Skills: Master the art of presenting yourself effectively to potential employers.</li>
+                    <li>Basic Communication: Develop essential verbal and non-verbal communication skills.</li>
+                    <li>Body Language: Understand the impact of body language in professional settings.</li>
+                    <li>LinkedIn Optimization: Learn how to create an impressive LinkedIn profile that attracts
+                        recruiters.</li>
+                </ol>
+
+                <button>Learn more</button>
+
+            </div>
+
+            <div class="right">
+                <img src="https://images.unsplash.com/photo-1558403194-611308249627">
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
